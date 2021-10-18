@@ -17,6 +17,8 @@
 | 3             | ` isFulltext = true;        searchPreferences= searchPreferences.withFulltext(isFulltext);`                                                                               | `true`          |
 | 4             | `isKeepSearchString = true; searchPreferences= searchPreferences.withKeepSearchString(isKeepSearchString);`                                                               | `true`          |
 
+![](https://i.imgur.com/NHc0Df8.png)
+
 ![](https://i.imgur.com/7AeFBVP.png)
 
 ![](https://i.imgur.com/unlcUBb.png)
