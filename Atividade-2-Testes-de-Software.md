@@ -3,11 +3,21 @@
 
 | Decisão (linha) | Condição                                              | Situação para verdadeiro                                                                                                  | Situação para falso                                                                       |
 |-----------------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| 19              | `isCaseSensitive == true`                                       | Variável boolean e true e  exite objeto searchDisplayMode                                                                     | Variável boolean e false e  exite objeto searchDisplayMode                               |
-| 22             | `isRegularExpression == true`                                       | Variável boolean e true e  exite objeto searchDisplayMode                                                                 | Variavel boolean e false e  exite objeto searchDisplayMode                                                       |
-| 25             | `isFulltext == true`                      | Variável boolean e true e  exite objeto searchDisplayMode                                                                                                               | Variavel boolean e false e  exite objeto searchDisplayMode                                                      |
-| 28             | `isKeepSearchString == true`           | Variável boolean e true e  exite objeto searchDisplayMode        | Variável boolean e false e  exite objeto searchDisplayModeo           |
+| 19              | `isCaseSensitive == true`                                       | Variavel boolean e true e  exite objeto searchDisplayMode                                                                     | Variavel boolean e false e  exite objeto searchDisplayMode                               |
+| 22             | `isRegularExpression == true`                                       | Variavel boolean e true e  exite objeto searchDisplayMode                                                                 | Variavel boolean e false e  exite objeto searchDisplayMode                                                       |
+| 25             | `isFulltext == true`                      | Variavel boolean e true e  exite objeto searchDisplayMode                                                                                                               | Variavel boolean e false e  exite objeto searchDisplayMode                                                      |
+| 28             | `isKeepSearchString == true`           | Variavel boolean e true e  exite objeto searchDisplayMode        | Variavel boolean e false e  exite objeto searchDisplayModeo           |
 
 
 
-| Caso de teste | Entradas  
+| Caso de teste | Entradas                                                                                                                                                                                        | Saídas Esperadas |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| 1             | `isCaseSensitive = true;        searchPreferences= searchPreferences.withCaseSensitive(isCaseSensitive);`                                                                     | `true`           |
+| 2             | `isRegularExpression = true; searchPreferences= searchPreferences.withRegularExpression(isRegularExpression);`                                                                                                                                                                       | `true`          |
+| 3             | ` isFulltext = true;        searchPreferences= searchPreferences.withFulltext(isFulltext);`                                                                               | `true`          |
+| 4             | `isKeepSearchString = true; searchPreferences= searchPreferences.withKeepSearchString(isKeepSearchString);`                                                               | `true`          |
+
+![](https://i.imgur.com/7AeFBVP.png)
+
+![](https://i.imgur.com/unlcUBb.png)
+
